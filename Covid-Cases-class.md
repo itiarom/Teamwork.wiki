@@ -5,7 +5,7 @@
 > private πεδίο patientLocation για την εισαγωγή της τοποθεσίας του κρούσματος
 * static Protected πίνακας symptoms_counter τύπου int για την καταγραφή του πλήθους των συμπτωμάτων[13]
 * Private πεδίο πίνακας patientSymptoms για την καταγραφή ποιων κρουσμάτων έχει κάθε ασθενής[13] θέσεων
-* static Protected πινάκας ssn τύπου int για την φύλλαξη των αμκα των κρουσμάτων( "βάση δεδομένων" των αμκα των ασθενών)(simpleton?)
+* static Protected πινάκας ssn[][] τύπου int για την φύλλαξη των αμκα των κρουσμάτων( "βάση δεδομένων" των αμκα των ασθενών)(simpleton?)(1 data base ,2 verified)
 > Private πεδίο int patientSsn για την εισαγωγή του αμκα του κρούσματος και επαλήθευση με την βάση δεδομένων
 * static Private λίστα password τύπου String για τη φύλλαξη των κωδικών
 > private πεδίο patientPassword για την εισαγωγή του κωδικού του κρούσματος
